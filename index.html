@@ -652,6 +652,7 @@
             if (!mole.classList.contains('visible')) return;
 
             mole.classList.remove('visible');
+            currentMole = -1;
             score += 10;
             document.getElementById('currentScore').textContent = score;
 
